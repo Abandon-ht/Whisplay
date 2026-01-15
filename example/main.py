@@ -147,7 +147,7 @@ class TcpJsonClient:
 
     def connect(self):
         self.sock = socket.create_connection((self.host, self.port), timeout=self.timeout)
-        self.sock.settimeout(self.timeout)
+        self.sock.settimeout(None)
 
     def close(self):
         if self.sock:
